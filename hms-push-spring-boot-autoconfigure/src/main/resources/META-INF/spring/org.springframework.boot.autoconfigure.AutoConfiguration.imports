@@ -1,0 +1,3 @@
+ru.tardyon.maven.hms.push.spring.HmsPushAutoConfiguration
+ru.tardyon.maven.hms.push.spring.HmsPushHealthAutoConfiguration
+ru.tardyon.maven.hms.push.spring.HmsPushMetricsAutoConfiguration
